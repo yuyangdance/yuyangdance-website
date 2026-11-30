@@ -358,6 +358,20 @@
   <input id="line_id" name="line_id" required maxlength="100"
     placeholder="請輸入 LINE ID">
 
+  <div>
+  <label for="remittance_last5">匯款帳號末五碼</label>
+  <input
+    type="text"
+    id="remittance_last5"
+    name="remittance_last5"
+    maxlength="5"
+    pattern="[0-9]{5}"
+    inputmode="numeric"
+    placeholder="請填寫匯款帳號末五碼"
+    required
+  >
+  </div>
+  
   <button id="submitButton" type="submit">
     送出報名申請
   </button>
