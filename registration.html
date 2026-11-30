@@ -478,6 +478,7 @@ loadCapacity();
       const phone = document.getElementById("phone").value.trim();
       const email = document.getElementById("email").value.trim();
       const lineId = document.getElementById("line_id").value.trim();
+      const remittance_last5 = document.getElementById("remittance_last5").value.trim();
 
       if (
         !name || !gender || !birthDate || !grade ||
@@ -505,7 +506,8 @@ loadCapacity();
             p_school: school,
             p_dance_experience: danceExperience,
             p_guardian_name: guardianName,
-            p_line_id: lineId
+            p_line_id: lineId,
+            p_remittance_last5: remittance_last5
           }
         );
 
